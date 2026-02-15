@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+    height: 100vh;
+    padding: 57px;
+
+    
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #1b2316;
+    color: #fff;
+    
+    background-image: url("./assets/bg.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.border {
+    border-width: 1px;
+    border-style: solid;
+    border-top-color: rgba(255, 255, 255, 0.2);
+    border-right-color: rgba(255, 255, 255, 0.15);
+    border-bottom-color: rgba(255, 255, 255, 0.25);
+    border-left-color: rgba(255, 255, 255, 0.4);
+}
